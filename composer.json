@@ -1,0 +1,43 @@
+{
+    "name": "dept-of-scrapyard-robotics/generic-buttons",
+    "description": "Drive generic GPIO buttons with Fabricate",
+    "type": "library",
+    "version": "0.6.0",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4|^8.5|^8.6",
+        "fabricate/actuation": "^0.6.0",
+        "fabricate/circuits": "^0.6.0",
+        "fabricate/nuts-and-bolts": "^0.6.0",
+        "gpio/contracts": "^0.6.0",
+        "gpio/digital": "^0.6.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4"
+    },
+    "autoload": {
+        "psr-4": {
+            "DeptOfScrapyardRobotics\\Actuators\\GenericButtons\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DeptOfScrapyardRobotics\\Actuators\\GenericButtons\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "0.6.x-dev"
+        },
+        "scrapyard-io": {
+            "providers": [
+                "DeptOfScrapyardRobotics\\Actuators\\GenericButtons\\GenericButtonsServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
